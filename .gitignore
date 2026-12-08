@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Secrets
+.env
+
+# Runtime artifacts & caches
+data/cache/*.json
+data/cache/*.csv
+data/cache/*.parquet
+.pytest_cache/
